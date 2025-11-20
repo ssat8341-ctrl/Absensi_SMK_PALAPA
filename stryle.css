@@ -1,0 +1,231 @@
+/* ========== GLOBAL ========== */
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #fff;
+
+  background: linear-gradient(135deg, #3a0ca3, #7209b7, #560bad, #4cc9f0, #4361ee, #4895ef, #7209b7, #3f37c9, #4361ee, #4cc9f0);
+
+  background-size: 1800% 1800%;
+  animation: purpleBlueRGB 18s ease infinite;
+}
+
+@keyframes purpleBlueRGB {
+  0% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 50% 100%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  75% {
+    background-position: 50% 0%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes smoothRGB {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes rgbCycle {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ========== FORM PAGE ========== */
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 750px;
+  padding: 28px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.form-card h1 {
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.form-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+.form-table td {
+  padding: 10px 5px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  outline: none;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #111;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.04);
+}
+
+.link {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* ========== HALAMAN KEDUA (ADMIN) ========== */
+.admin-page {
+  padding: 40px;
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.admin-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.back {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 8px 14px;
+  border-radius: 10px;
+  backdrop-filter: blur(7px);
+}
+
+.tables-wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 25px;
+}
+
+.table-card {
+  padding: 15px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.table-card h3 {
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.data-table th {
+  background: rgba(255, 255, 255, 0.2);
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.data-table td {
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+.edit,
+.del {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.edit {
+  background: #00ffea;
+  color: #111;
+}
+
+.del {
+  background: #ff4d4d;
+  color: #fff;
+}
+
+/* edit page */
+.center {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.btn-ghost {
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  text-decoration: none;
+}

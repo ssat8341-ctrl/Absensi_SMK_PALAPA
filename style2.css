@@ -1,0 +1,31 @@
+/* Perbaikan tabel agar kolom tidak tabrakan */
+table th:nth-child(5),
+table td:nth-child(5) {
+  width: 110px; /* Kolom Status */
+}
+
+table th:nth-child(6),
+table td:nth-child(6) {
+  width: 130px; /* Kolom Aksi */
+}
+
+/* Tombol lebih rapih */
+.action-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Pastikan badge status tidak mepet */
+.status {
+  display: inline-block;
+  margin: 2px 0;
+}
+.btn-edit,
+.btn-delete {
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
